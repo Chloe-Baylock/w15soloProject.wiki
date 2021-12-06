@@ -11,6 +11,8 @@
 
 # 3. Booking
   * any logged in user can book a spot they choose
+  * logged in users can edit their bookings
+  * logged in users can delete their bookings
   * the site will update to show that the spot has been booked
 
 # 4. Hosting on Heroku
