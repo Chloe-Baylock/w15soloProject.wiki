@@ -22,5 +22,5 @@
 | id          | integer   | primary key, not null |
 | userId      | integer   | foreign key, not null |
 | location    | varchar   | not null, unique      |
-| spotName    | varchar   | not null              |
+| locationName| varchar   | not null              |
 | description | varchar   | not null              |
