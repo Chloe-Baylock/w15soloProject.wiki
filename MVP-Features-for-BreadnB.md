@@ -3,9 +3,11 @@
   * site interactivity changes depending on user authentication
 
 # 2. Spots
-  * any user can view available places to stay
-  * users can view a description of the place
-  * users can view other users staying at the same place
+  * any user can view images and descriptions about available places to stay
+  * logged in users can
+    * view other users staying in the same place
+    * create a place to stay
+    * edit and delete any places they made
 
 # 3. Booking
   * any logged in user can book a spot they choose
