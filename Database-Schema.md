@@ -1,0 +1,26 @@
+# Database Schema
+## `users`
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | primary key, not null |
+| fullName       | varchar   | not null              |
+| email          | varchar   | not null, unique      |
+| hashedPassword | text      | not null              |
+| bakingSkill    | varchar   | not null              |
+
+## `bookings`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | primary key, not null |
+| userId      | integer   | foreign key, not null |
+| spotId      | integer   | foreign key, not null |
+| isHost      | boolean   | not null              |
+| timespan    | varchar   | not null              |
+
+## `locations`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | primary key, not null |
+| location    | varchar   | not null, unique      |
+| spotName    | varchar   | not null              |
+| description | varchar   | not null              |
