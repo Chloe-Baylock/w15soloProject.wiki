@@ -13,14 +13,14 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | primary key, not null |
 | userId      | integer   | foreign key, not null |
-| spotId      | integer   | foreign key, not null |
-| isHost      | boolean   | not null              |
+| locationId  | integer   | foreign key, not null |
 | timespan    | varchar   | not null              |
 
 ## `locations`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | primary key, not null |
+| userId      | integer   | foreign key, not null |
 | location    | varchar   | not null, unique      |
 | spotName    | varchar   | not null              |
 | description | varchar   | not null              |
